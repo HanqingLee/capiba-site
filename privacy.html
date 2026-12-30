@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capiba — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Capiba, an open-source, self-hosted (BYOS) personal AI companion for iOS.">
+  <style>
+    :root {
+      --bg: #f8f9fb;
+      --surface: #ffffff;
+      --text: #1b2430;
+      --muted: #526071;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f141b;
+        --surface: #171e28;
+        --text: #e6edf5;
+        --muted: #9aa7b8;
+        --border: #283343;
+        --accent: #2dd4bf;
+        --accent-soft: #122c2a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin: 20px 0;
+    }
+    .callout {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 20px 0;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.28rem;
+      letter-spacing: -0.01em;
+    }
+    h3 { margin: 18px 0 8px; font-size: 1.05rem; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--bg); font-weight: 600; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--bg);
+      padding: 2px 5px;
+      border-radius: 5px;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <nav aria-label="Primary">
+        <a href="./index.html">Capiba Home</a>
+        <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+        <a href="https://github.com/HanqingLee/capiba" rel="noopener">Open-Source Repository</a>
+      </nav>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 31, 2026 &middot; Application: Capiba (iOS, Bundle ID <code>com.hanqing.ledger</code>)</p>
+    </header>
+
+    <div class="callout">
+      <strong>Plain-English Summary:</strong> Capiba is an open-source, self-hosted (<strong>Bring Your Own Server — BYOS</strong>) iOS companion app. The developer does <strong>not</strong> operate a central cloud account system, does <strong>not</strong> run advertising, tracking, or third-party analytics SDKs, and does <strong>not</strong> collect, sell, or share your personal data. All data leaves your iPhone solely to the self-hosted server URL you explicitly configure (and to Apple system frameworks when you enable optional on-device features).
+    </div>
+
+    <section class="card">
+      <h2>1. Who We Are &amp; Architecture (BYOS)</h2>
+      <p>Capiba is developed and maintained by <strong>Hanqing Li</strong> as an open-source project (Apache-2.0). Capiba for iOS acts strictly as a client interface connecting over HTTPS to a Capiba server instance owned and operated by you.</p>
+      <ul>
+        <li><strong>No developer cloud backend:</strong> There is no developer-hosted registration, login database, or analytics server for App Store users.</li>
+        <li><strong>Zero third-party tracking SDKs:</strong> Capiba includes no advertising SDKs, no IDFA / App Tracking Transparency tracking, no cross-app identifiers, and no third-party analytics or crash-reporting SDKs.</li>
+        <li><strong>You choose your AI model providers:</strong> Your self-hosted Capiba server forwards prompts only to the language model APIs or local models (such as local inference runtimes or commercial API providers) that you configure on your own server. Review the privacy terms of any model provider you choose to connect.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Where Your Data Goes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Destination</th>
+            <th>What Is Sent</th>
+            <th>Who Controls It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Your Self-Hosted Capiba Server</strong> (URL entered by you on the Pairing screen)</td>
+            <td>Chat messages, attachments you choose to send, saved workspace files, device pairing metadata (device name, model, iOS version, app version), outputs of optional device skills you explicitly invoke or approve, simplified Footprint summaries (only if Footprint &amp; signal switches are enabled), and sanitized client diagnostics/crash logs (stripped of credentials, emails, phone numbers, chat content, and raw GPS).</td>
+            <td><strong>You</strong> (the server operator). The app developer has zero access to your server.</td>
+          </tr>
+          <tr>
+            <td><strong>Apple System Services</strong></td>
+            <td>Standard Apple OS capabilities you opt into: APNs push token delivery (if you configure push on your server), on-device Speech / Vision / NaturalLanguage processing, Apple Maps deep links, and Apple HealthKit / HomeKit / EventKit / Contacts / Photos local storage.</td>
+            <td>Apple Inc., governed by Apple's platform privacy terms.</td>
+          </tr>
+          <tr>
+            <td><strong>Temporary App Review Sandbox</strong> (<code>demo.tap-yum.com</code>)</td>
+            <td>Used exclusively for Apple App Store Review evaluation with 100% synthetic sample data. Do not enter personal or sensitive information if you connect to a temporary demo server; demo container data is ephemeral and periodically wiped.</td>
+            <td>Maintainer (isolated sandbox container, physically separated from any personal systems, with zero external messaging credentials).</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>3. Regional Availability (China Mainland Excluded)</h2>
+      <p>The initial App Store release of Capiba for iOS is offered in <strong>English (en-US)</strong> and is distributed exclusively in supported international App Store territories. <strong>Capiba is not offered or distributed on the China Mainland (CHN) App Store storefront.</strong></p>
+    </section>
+
+    <section class="card">
+      <h2>4. Device Permissions &amp; Background Modes</h2>
+      <p>Every iOS permission in Capiba is <strong>optional</strong> and requested only when you enable or trigger the corresponding capability. You can pause all device skills globally or toggle each individual skill at any time under <strong>Settings &rarr; Device Permissions &amp; Safety</strong>, or revoke access in iOS Settings.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission / Mode</th>
+            <th>Purpose &amp; Data Handling</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Camera &amp; Photo Library (Read / Add)</strong></td>
+            <td>Capture receipts or documents, browse/export selected photos to send to your server, run on-device OCR/image recognition, or save assistant images to Photos. By default, image GPS EXIF metadata is stripped unless you enable "Preserve photo location" in Settings.</td>
+          </tr>
+          <tr>
+            <td><strong>Speech Recognition</strong></td>
+            <td>On-device transcription of audio files you explicitly select. Live microphone recording is not used (<code>NSMicrophoneUsageDescription</code> is not requested).</td>
+          </tr>
+          <tr>
+            <td><strong>Calendar (Full Access)</strong></td>
+            <td>Reads event titles and times within requested date ranges. When you explicitly approve a write action in-app, Capiba may create or delete <em>only</em> events created by Capiba itself (ownership tracked locally).</td>
+          </tr>
+          <tr>
+            <td><strong>Reminders, Alarms &amp; Contacts</strong></td>
+            <td>Queries, creates, completes, or updates reminders, system alarms/timers (AlarmKit), or contacts solely on your explicit request.</td>
+          </tr>
+          <tr>
+            <td><strong>Location (When In Use &amp; Always) + Motion &amp; Fitness</strong></td>
+            <td>Supports optional <strong>Footprint</strong> personal trip logging (<strong>OFF by default</strong>) and on-demand nearby lookup. Raw point-by-point GPS tracks are stored locally in an SQLite database on your iPhone. When enabled, only simplified trip polylines or arrival/departure summaries sync to your own server according to your per-signal switches. Motion activity is used locally to pause GPS when stationary and classify travel mode.</td>
+          </tr>
+          <tr>
+            <td><strong>Apple Health (Read &amp; Write)</strong></td>
+            <td>Strictly opt-in. Reads steps, heart rate, sleep, workouts, or body metrics for personal summaries on your request, or logs weight, water intake, or blood pressure to Apple Health. Capiba does not use HealthKit data for advertising, marketing, or data mining, does not share it with third-party data brokers, and does not provide medical advice.</td>
+          </tr>
+          <tr>
+            <td><strong>HomeKit, Bluetooth LE &amp; NFC</strong></td>
+            <td>Optional on-device skills to inspect or control authorized HomeKit accessories, scan/connect to nearby Bluetooth LE peripherals, or read/write NDEF NFC tags when explicitly invoked on a physical device.</td>
+          </tr>
+          <tr>
+            <td><strong>Media &amp; Apple Music</strong></td>
+            <td>Optionally reads currently playing track metadata or controls local playback on request.</td>
+          </tr>
+          <tr>
+            <td><strong>Notifications &amp; Background Modes</strong></td>
+            <td><code>remote-notification</code> delivers replies from your server; <code>fetch</code> performs periodic sync; <code>audio</code> supports user-enabled spoken reply playback over headphones; <code>location</code> supports user-enabled Footprint logging (OFF by default).</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><em>Note:</em> WeatherKit is disabled in Release builds, and live microphone capture is not included.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. On-Device Storage, Security &amp; Diagnostics</h2>
+      <ul>
+        <li><strong>Local storage:</strong> Pairing credentials are stored in the iOS Keychain. Cached messages, saved files, and optional Footprint history live inside the app's sandboxed storage on your iPhone.</li>
+        <li><strong>Transport security:</strong> Communication with your server uses standard HTTPS/TLS provided by Apple's networking stack (local LAN networking is allowed only if you explicitly enter a local server address).</li>
+        <li><strong>Sanitized diagnostics:</strong> Built-in diagnostic and Apple MetricKit crash/hang summaries are sent only to your own self-hosted server's <code>/app/v1/telemetry/events</code> endpoint. Before leaving the device, Capiba automatically strips forbidden keys and redacts Bearer tokens, API keys, passwords, emails, phone numbers, chat content, and GPS coordinates.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Data Retention, Erasure &amp; Your Controls</h2>
+      <p>Because there is no central developer account, you have direct, immediate control over all data stored on your iPhone:</p>
+      <ul>
+        <li><strong>Clear Media Cache:</strong> Go to <strong>Settings &rarr; Files &amp; Privacy &rarr; Clear Image &amp; File Cache</strong>.</li>
+        <li><strong>Clear Footprint History:</strong> Go to <strong>Settings &rarr; Footprint &amp; Frequent Places &rarr; Clear All Local Footprint Data</strong>.</li>
+        <li><strong>Unpair &amp; Erase Local Data:</strong> Go to <strong>Settings &rarr; Unpair / Switch Server</strong> and choose <strong>Sign Out &amp; Erase Local Footprint and Geofences</strong> to delete local sessions, chat cache, pending items, and Footprint history.</li>
+        <li><strong>Server-Side Data:</strong> Managed directly on your own self-hosted Capiba server instance; delete your server's data directory at any time.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>Capiba is a general-purpose productivity utility and is not directed to children under 13 (or the minimum digital consent age in your jurisdiction). Because the developer does not collect user data, we do not knowingly collect personal information from children.</p>
+    </section>
+
+    <section class="card">
+      <h2>8. Open-Source Transparency &amp; Policy Updates</h2>
+      <p>Capiba's iOS client and server codebase are published under the Apache-2.0 license so anyone can independently audit network calls, permission usage, and telemetry sanitization. If we update this Privacy Policy, we will post the revised version at this URL and update the Effective Date above.</p>
+    </section>
+
+    <section class="card">
+      <h2>9. Contact Us</h2>
+      <p>For privacy questions, data-handling inquiries, or security reports:</p>
+      <ul>
+        <li><strong>Support Page:</strong> <a href="./support.html">Capiba Support</a></li>
+        <li><strong>General Issues &amp; Questions:</strong> <a href="https://github.com/HanqingLee/capiba/issues" rel="noopener">GitHub Issues (HanqingLee/capiba)</a></li>
+        <li><strong>Private Security Disclosures:</strong> <a href="https://github.com/HanqingLee/capiba/security/advisories" rel="noopener">GitHub Security Advisories</a></li>
+        <li><strong>Developer Contact Email:</strong> <a href="mailto:hanqingdyx@gmail.com">hanqingdyx@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Hanqing Li &middot; Capiba Open-Source Project (Apache-2.0)
+    </footer>
+  </main>
+</body>
+</html>

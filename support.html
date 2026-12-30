@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capiba — Support &amp; Help Center</title>
+  <meta name="description" content="Support, setup instructions, FAQ, and contact channels for Capiba iOS — a self-hosted personal AI companion.">
+  <style>
+    :root {
+      --bg: #f8f9fb;
+      --surface: #ffffff;
+      --text: #1b2430;
+      --muted: #526071;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f141b;
+        --surface: #171e28;
+        --text: #e6edf5;
+        --muted: #9aa7b8;
+        --border: #283343;
+        --accent: #2dd4bf;
+        --accent-soft: #122c2a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin: 20px 0;
+    }
+    h2 { margin: 6px 0 12px; font-size: 1.25rem; }
+    h3 { margin: 18px 0 6px; font-size: 1.03rem; }
+    ol, ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--bg);
+      padding: 2px 5px;
+      border-radius: 5px;
+    }
+    a { color: var(--accent); }
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <nav aria-label="Primary">
+        <a href="./index.html">Capiba Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html" aria-current="page">Support</a>
+        <a href="https://github.com/HanqingLee/capiba" rel="noopener">Open-Source Repository</a>
+      </nav>
+      <h1>Capiba Support</h1>
+      <p class="meta">Help, Self-Hosting Setup, Troubleshooting &amp; Contact &middot; iOS 26.0+</p>
+    </header>
+
+    <section class="card">
+      <span class="pill">Getting Started</span>
+      <h2>1. Connect Capiba to Your Self-Hosted Server (BYOS)</h2>
+      <p>Capiba for iOS is a Bring-Your-Own-Server (BYOS) client. You need a running Capiba server reachable over HTTPS (or on your local network).</p>
+      <ol>
+        <li><strong>Deploy your server:</strong> Follow the Docker Compose quick-start guide in the <a href="https://github.com/HanqingLee/capiba" rel="noopener">Capiba Open-Source Repository</a> and expose the gateway behind HTTPS (for example, via Caddy or Tailscale Serve).</li>
+        <li><strong>Generate a pairing code:</strong> Obtain a pairing code or access token from your server administrator console or container setup output.</li>
+        <li><strong>Pair on iPhone:</strong> Open Capiba, enter your server URL (ending in <code>/app/v1</code>, e.g. <code>https://your-server.example/app/v1</code>), paste your pairing code, and tap <strong>Connect</strong>.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <span class="pill">FAQ</span>
+      <h2>2. Frequently Asked Questions</h2>
+
+      <h3>Does Capiba require a subscription or developer account?</h3>
+      <p>No. Capiba has no central developer accounts and no in-app purchases. You host your own server and configure your preferred AI model providers (such as OpenAI-compatible APIs, Anthropic, Gemini, or local inference) directly on your server.</p>
+
+      <h3>Why is Capiba not available in China Mainland?</h3>
+      <p>The initial English (en-US) App Store release targets international storefronts and excludes China Mainland (CHN). Open-source source code and self-hosting instructions remain available publicly on GitHub.</p>
+
+      <h3>How do I control which iPhone permissions Capiba can use?</h3>
+      <p>Every on-device skill (Calendar, Reminders, Alarms, Contacts, Photos, Apple Health, HomeKit, Bluetooth LE, NFC, Shortcuts, and Footprint) is optional. Open <strong>Settings &rarr; Device Permissions &amp; Safety</strong> inside Capiba to toggle individual capabilities or pause all device skills with one switch. You can also manage permissions anytime in iOS Settings.</p>
+
+      <h3>How does Footprint work, and is it on by default?</h3>
+      <p>Footprint is <strong>disabled by default</strong>. When you manually turn it on, raw GPS points stay on your iPhone. Only arrival/departure events or simplified trip summaries sync to your own server according to the switches you enable under <strong>Settings &rarr; Footprint &amp; Frequent Places</strong>.</p>
+
+      <h3>How do I unpair or erase all local data on my iPhone?</h3>
+      <p>Open <strong>Settings &rarr; Unpair / Switch Server</strong> and select <strong>Sign Out &amp; Erase Local Footprint and Geofences</strong>. This removes your local session token, cached chats, pending drafts, and on-device Footprint database immediately.</p>
+    </section>
+
+    <section class="card">
+      <span class="pill">Troubleshooting</span>
+      <h2>3. Common Issues</h2>
+      <ul>
+        <li><strong>Cannot connect / Invalid server URL:</strong> Verify your server URL begins with <code>https://</code> and includes the <code>/app/v1</code> API prefix, and test <code>GET /app/v1/health</code> from a browser.</li>
+        <li><strong>Session expired or revoked:</strong> Re-enter a valid pairing code from your server or check <strong>Settings &rarr; Paired Devices</strong> to confirm the device was not revoked.</li>
+        <li><strong>Push notifications not arriving:</strong> Confirm notifications are allowed in iOS Settings and that your self-hosted gateway has valid push credentials configured.</li>
+        <li><strong>Spoken reply playback (TTS) unavailable:</strong> Ensure your self-hosted server has <code>ffmpeg</code> and a TTS backend configured; chat and cards work normally even if TTS is off.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <span class="pill">Contact</span>
+      <h2>4. Report a Bug or Contact Maintainer</h2>
+      <ul>
+        <li><strong>Bug Reports &amp; Feature Requests:</strong> <a href="https://github.com/HanqingLee/capiba/issues" rel="noopener">Open an Issue on GitHub</a> (please include your iOS version, Capiba build number from Settings, and steps to reproduce — never attach access tokens or private logs).</li>
+        <li><strong>Security Vulnerabilities:</strong> Report privately via <a href="https://github.com/HanqingLee/capiba/security/advisories" rel="noopener">GitHub Security Advisories</a>.</li>
+        <li><strong>Direct Support Email:</strong> <a href="mailto:hanqingdyx@gmail.com">hanqingdyx@gmail.com</a> (typical response time: 2–3 business days).</li>
+        <li><strong>Privacy Policy:</strong> <a href="./privacy.html">Read the Capiba Privacy Policy</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Hanqing Li &middot; Capiba Open-Source Project (Apache-2.0)
+    </footer>
+  </main>
+</body>
+</html>

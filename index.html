@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capiba — Calm Self-Hosted Personal AI Companion</title>
+  <meta name="description" content="Capiba is an open-source, self-hosted (BYOS) personal AI companion for iPhone — quiet by default, structured on screen, and under your control.">
+  <style>
+    :root {
+      --bg: #f8f9fb;
+      --surface: #ffffff;
+      --text: #1b2430;
+      --muted: #526071;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f141b;
+        --surface: #171e28;
+        --text: #e6edf5;
+        --muted: #9aa7b8;
+        --border: #283343;
+        --accent: #2dd4bf;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 20px 64px; }
+    h1 { margin: 0 0 10px; font-size: 2.3rem; letter-spacing: -0.025em; }
+    .lead { color: var(--muted); font-size: 1.12rem; margin: 0 0 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 28px 0; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .links { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Capiba</h1>
+    <p class="lead">A calm, open-source, self-hosted personal AI companion for iPhone. Own your server, choose your models, and keep daily briefings, chat, files, and optional device skills in one quiet workspace.</p>
+
+    <div class="links">
+      <a class="btn primary" href="https://github.com/HanqingLee/capiba" rel="noopener">View on GitHub</a>
+      <a class="btn" href="./support.html">Support &amp; Setup Guide</a>
+      <a class="btn" href="./privacy.html">Privacy Policy</a>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Bring Your Own Server</h2>
+        <p>Connect directly to your private Capiba server over HTTPS. Zero central developer accounts and zero third-party ad or analytics SDKs.</p>
+      </div>
+      <div class="card">
+        <h2>Structured Overview</h2>
+        <p>Review active matters, schedules, decision cards, checklists, and saved files without digging through noisy chat threads.</p>
+      </div>
+      <div class="card">
+        <h2>Opt-In iPhone Skills</h2>
+        <p>Enable only the device capabilities you want—Calendar, Reminders, Shortcuts, Apple Health, or local Footprint—with granular controls in Settings.</p>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 Hanqing Li &middot; Apache-2.0 Open-Source Project &middot; Available internationally on the App Store (excluding China Mainland).
+    </footer>
+  </main>
+</body>
+</html>
