@@ -38,7 +38,6 @@ Go to **Settings -> Unpair / Switch Server** and choose **Sign Out & Erase Local
 
 ## 4. Contact & Reporting
 
-- **Bug Reports & Feature Requests:** https://github.com/HanqingLee/capiba/issues (include iOS version, build number from Settings, and repro steps; never paste tokens or private logs)
-- **Private Security Reports:** https://github.com/HanqingLee/capiba/security/advisories
+- **Bug Reports & Feature Requests:** https://github.com/HanqingLee/capiba-site/issues (include iOS version, build number from Settings, and repro steps; never paste tokens or private logs)
 - **Support Email:** hanqingdyx@gmail.com (typical response time: 2–3 business days)
-- **Privacy Policy:** https://hanqinglee.github.io/capiba/privacy.html
+- **Privacy Policy:** [PRIVACY.md](./PRIVACY.md)

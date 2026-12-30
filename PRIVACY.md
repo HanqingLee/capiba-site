@@ -65,7 +65,7 @@ Capiba is licensed under Apache-2.0 so you can inspect network calls, permission
 
 ## 9. Contact
 
-- **GitHub Issues:** https://github.com/HanqingLee/capiba/issues
-- **Security Advisories:** https://github.com/HanqingLee/capiba/security/advisories
-- **Support Page:** https://hanqinglee.github.io/capiba/support.html
+- **Support Page:** [SUPPORT.md](./SUPPORT.md)
+- **Support & Bug Tracker:** https://github.com/HanqingLee/capiba-site/issues
+- **Main Open-Source Repository:** https://github.com/HanqingLee/capiba
 - **Email:** hanqingdyx@gmail.com
